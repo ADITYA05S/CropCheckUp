@@ -1,0 +1,158 @@
+{
+  "Apple___Apple_scab": {
+    "name": "Apple Scab",
+    "symptoms": "Olive-green to black velvety spots on leaves; yellowing and premature leaf drop. Fruit develops brown, corky, and cracked lesions.",
+    "causes": "Fungus (Venturia inaequalis). Overwinters in fallen leaves; spread by wind and rain in cool, wet spring weather.",
+    "management": "Rake and destroy fallen leaves; prune for airflow; plant resistant varieties like 'Liberty'; apply fungicides starting at bud break."
+  },
+  "Apple___Black_rot": {
+    "name": "Apple Black Rot",
+    "symptoms": "'Frog-eye' leaf spots (purple margins with tan centers). Fruit shows sunken brown lesions with concentric rings, eventually mummifying. Sunken cankers on branches.",
+    "causes": "Fungus (Botryosphaeria obtusa). Thrives in warm, humid conditions; overwinters in mummified fruit and bark cankers.",
+    "management": "Remove and destroy mummified fruit and cankered branches; prune dead wood; manage fire blight and insect wounds; use general-purpose fungicides."
+  },
+  "Apple___Cedar_apple_rust": {
+    "name": "Cedar Apple Rust",
+    "symptoms": "Bright yellow-orange spots on upper leaf surfaces; hair-like tubes (aecia) on leaf undersides. Fruit may have raised yellow lesions. Brown galls on alternate host (Juniper/Cedar).",
+    "causes": "Fungus (Gymnosporangium juniperi-virginianae). Requires two hosts (Apple and Cedar) to complete its life cycle.",
+    "management": "Remove nearby cedar trees or galls from them; plant resistant apple varieties like 'Delicious'; apply preventative fungicides from pink bud through petal fall."
+  },
+  "Cherry_(including_sour)___Powdery_mildew": {
+    "name": "Cherry Powdery Mildew",
+    "symptoms": "White, patches of felt-like fungal growth on leaves; leaves may pucker, curl upward, and become brittle. Fruit may show white powdery bloom.",
+    "causes": "Fungus (Podosphaera clandestina). Overwinters in buds; favored by warm temperatures and high humidity.",
+    "management": "Prune for air circulation; remove water sprouts; apply sulfur or strobilurin fungicides starting at bloom."
+  },
+  "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": {
+    "name": "Gray Leaf Spot (Cercospora Leaf Spot)",
+    "symptoms": "Long, narrow, rectangular tan lesions strictly delimited by veins; lesions may show a silvery-gray cast in high humidity.",
+    "causes": "Fungus (Cercospora zeae-maydis). Overwinters in corn residue; favored by warm, very humid conditions.",
+    "management": "Practice crop rotation and tillage; plant resistant hybrids; apply foliar fungicides if disease pressure is high at tasseling."
+  },
+  "Corn_(maize)___Common_rust_": {
+    "name": "Common Rust",
+    "symptoms": "Small, cinnamon-brown pustules on both leaf surfaces; pustules rupture to release powdery spores and turn brownish-black.",
+    "causes": "Fungus (Puccinia sorghi). Spores blown from southern regions; favored by cool, moist weather.",
+    "management": "Plant resistant hybrids; early planting to avoid high inoculum levels; fungicides for specialty corn if necessary."
+  },
+  "Corn_(maize)___Northern_Leaf_Blight": {
+    "name": "Northern Leaf Blight",
+    "symptoms": "Large, elliptical, 'cigar-shaped' tan or grayish lesions up to 6 inches long; dark green/black fuzzy spore masses in center during humid weather.",
+    "causes": "Fungus (Exserohilum turcicum). Overwinters in corn residue; favored by moderate temperatures and extended leaf wetness.",
+    "management": "Use resistant hybrids (race-specific or partial); crop rotation and tillage; fungicides applied before or at tasseling."
+  },
+  "Grape___Black_rot": {
+    "name": "Grape Black Rot",
+    "symptoms": "Small circular tan spots with dark brown borders on leaves. Berries rot rapidly and shrivel into hard, black 'mummies'.",
+    "causes": "Fungus (Guignardia bidwellii). Overwinters in mummies and cane lesions; favored by warm, wet weather.",
+    "management": "Sanitation: remove mummified fruit; prune for air circulation; apply protective fungicides from early shoot growth through 4 weeks after bloom."
+  },
+  "Grape___Esca_(Black_Measles)": {
+    "name": "Esca (Black Measles)",
+    "symptoms": "'Tiger-stripe' foliar patterns (interveinal yellow/red patches). Berries develop dark spots with brown-purple rings ('measles').",
+    "causes": "Complex of fungi (e.g., Phaeomoniella chlamydospora) entering through pruning wounds.",
+    "management": "Avoid pruning in wet weather; use double pruning or wound protectants; remove and burn infected wood; reduce vine stress."
+  },
+  "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": {
+    "name": "Grape Leaf Blight",
+    "symptoms": "Large, irregular, angular spots, initially dull red/brown on upper surface, turning black and brittle. Premature leaf drop.",
+    "causes": "Fungus (Pseudocercospora vitis). Minor disease appearing late in the season.",
+    "management": "Improve air circulation; destroy crop residues; standard fungicide programs for other grape diseases usually control it."
+  },
+  "Orange___Haunglongbing_(Citrus_greening)": {
+    "name": "Huanglongbing (Citrus Greening)",
+    "symptoms": "Asymmetrical yellow mottling ('blotchy mottle') on leaves. Fruits are small, lopsided, bitter, and stay green at the bottom.",
+    "causes": "Bacterium (Candidatus Liberibacter asiaticus), spread by the Asian Citrus Psyllid.",
+    "management": "No cure; use pathogen-free nursery stock; remove infected trees immediately; control the psyllid vector with insecticides."
+  },
+  "Peach___Bacterial_spot": {
+    "name": "Peach Bacterial Spot",
+    "symptoms": "Small, angular, water-soaked spots on leaves that turn purple/black and fall out ('shot-hole'). Fruits develop deep pits or cracks.",
+    "causes": "Bacterium (Xanthomonas arboricola pv. pruni).",
+    "management": "Plant resistant varieties; apply copper sprays during dormant season; use Oxytetracycline during growing season."
+  },
+  "Pepper,_bell___Bacterial_spot": {
+    "name": "Pepper Bacterial Spot",
+    "symptoms": "Small, irregular water-soaked spots on leaves with yellow halos. Fruit spots are brown, raised, and scabby.",
+    "causes": "Bacterium (Xanthomonas vesicatoria). Introduced via seeds; spread by splashing water.",
+    "management": "Use certified disease-free seeds; practice crop rotation; use drip irrigation; apply copper-based bactericides."
+  },
+  "Potato___Early_blight": {
+    "name": "Potato Early Blight",
+    "symptoms": "Dark brown, circular spots with concentric 'target' rings on older leaves. Tubers show dark, sunken, corky rot.",
+    "causes": "Fungus (Alternaria solani). Favored by alternating wet and dry periods.",
+    "management": "Use resistant varieties; rotate crops; maintain plant vigor; apply fungicides like chlorothalonil."
+  },
+  "Potato___Late_blight": {
+    "name": "Potato Late Blight",
+    "symptoms": "Large, irregular 'greasy' dark-brown spots on leaves. White fuzzy growth on leaf undersides in humid weather. Tubers show reddish-brown rot.",
+    "causes": "Water mold (Phytophthora infestans). Favored by cool, wet, and humid conditions.",
+    "management": "Plant certified disease-free seed; destroy volunteer plants; use preventative copper or mancozeb fungicides."
+  },
+  "Squash___Powdery_mildew": {
+    "name": "Squash Powdery Mildew",
+    "symptoms": "Circular white powdery spots on upper leaf surfaces, stems, and petioles. Leaves eventually yellow, brown, and shrivel.",
+    "causes": "Fungus (Podosphaera xanthii). Thrives in warm, dry climates with high relative humidity around the plant.",
+    "management": "Plant resistant varieties; improve airflow and sun exposure; use neem oil, sulfur, or milk-water sprays."
+  },
+  "Strawberry___Leaf_scorch": {
+    "name": "Strawberry Leaf Scorch",
+    "symptoms": "Irregular purplish spots on upper leaf surfaces. Leaves may turn red/purple, dry up, and curl at edges ('scorched' look).",
+    "causes": "Fungus (Diplocarpon earliana). Spreads via splashing water; severe in moderate temperatures and wet conditions.",
+    "management": "Remove and destroy infected debris; use drip irrigation; improve air circulation; replant every few years."
+  },
+  "Tomato___Bacterial_spot": {
+    "name": "Tomato Bacterial Spot",
+    "symptoms": "Small, water-soaked dark spots on leaves, often with a yellow halo. Fruit shows small black specks that become brown, scabby, raised spots.",
+    "causes": "Bacterium (Xanthomonas spp.). Introduced via seeds or transplants; spread by rain or overhead irrigation.",
+    "management": "Use pathogen-free seeds; avoid overhead irrigation; apply copper-based bactericides mixed with mancozeb."
+  },
+  "Tomato___Early_blight": {
+    "name": "Tomato Early Blight",
+    "symptoms": "Dark brown, circular spots with concentric 'target' rings on older leaves. Can cause stem lesions and fruit rot.",
+    "causes": "Fungus (Alternaria solani). Favored by warm, wet conditions; often affects stressed plants.",
+    "management": "Crop rotation; mulch to prevent soil splashing; remove lower infected leaves; apply chlorothalonil."
+  },
+  "Tomato___Late_blight": {
+    "name": "Tomato Late Blight",
+    "symptoms": "Large, irregular water-soaked spots on leaves. White fuzzy growth on undersides. Fruits develop large, firm, brown, greasy-looking spots.",
+    "causes": "Water mold (Phytophthora infestans). Extremely aggressive in cool, wet weather.",
+    "management": "Plant resistant varieties; avoid overhead watering; rogue infected plants immediately; apply copper fungicides."
+  },
+  "Tomato___Leaf_Mold": {
+    "name": "Tomato Leaf Mold",
+    "symptoms": "Pale green to yellow spots on upper leaf surfaces; velvety olive-brown fungal growth on the underside. Leaves shrivel and drop.",
+    "causes": "Fungus (Passalora fulva). Thrives in very high humidity (above 85%), common in greenhouses.",
+    "management": "Improve ventilation to lower humidity; use drip irrigation; plant resistant cultivars."
+  },
+  "Tomato___Septoria_leaf_spot": {
+    "name": "Septoria Leaf Spot",
+    "symptoms": "Small circular spots with dark brown margins and tan/grey centers containing tiny black specks. Starts on lower leaves.",
+    "causes": "Fungus (Septoria lycopersici). Spreads via splashing water from rain or irrigation.",
+    "management": "Crop rotation; remove infected debris; mulch to prevent soil splash; apply chlorothalonil or mancozeb."
+  },
+  "Tomato___Spider_mites Two-spotted_spider_mite": {
+    "name": "Two-spotted Spider Mite",
+    "symptoms": "Tiny white/yellow stippling on upper leaf surfaces; leaves may turn bronze. Fine silky webbing on undersides in heavy infestations.",
+    "causes": "Tiny arachnids (Tetranychus urticae). Thrive in hot, dry, dusty conditions.",
+    "management": "Keep plants well-watered; hose mites off with water; use insecticidal soaps, neem oil, or predatory insects."
+  },
+  "Tomato___Target_Spot": {
+    "name": "Tomato Target Spot",
+    "symptoms": "Necrotic leaf spots with light centers and dark margins, showing concentric rings. Fruit has sunken craters with concentric circles.",
+    "causes": "Fungus (Corynespora cassiicola). Favored by high humidity and long periods of leaf wetness.",
+    "management": "Improve airflow; avoid overhead irrigation; rotate crops away from solanaceous hosts for 3 years; use fungicides."
+  },
+  "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+    "name": "Tomato Yellow Leaf Curl Virus (TYLCV)",
+    "symptoms": "Severe stunting; new leaves are small, yellow between veins, and curl upward like a cup. Reduced fruit production.",
+    "causes": "Virus transmitted by the silverleaf whitefly.",
+    "management": "Control whiteflies with insecticides or sticky traps; use resistant varieties; immediately rogue and destroy infected plants."
+  },
+  "Tomato___Tomato_mosaic_virus": {
+    "name": "Tomato Mosaic Virus (ToMV)",
+    "symptoms": "Mottling of leaves with light and dark green patches; leaf curling, twisting, or stunting. Fruit may show internal browning.",
+    "causes": "Extremely stable virus spread by contaminated tools, hands, clothing, and seeds.",
+    "management": "Use certified seeds and resistant varieties; strict sanitation (wash hands, disinfect tools); rogue infected plants."
+  }
+}

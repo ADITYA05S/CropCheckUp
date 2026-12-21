@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Local tooling and generated files
+*.log
+.DS_Store
+.env
+.env.*
+!.env.example
+.cache/
+.venv/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+
+# Temporary files
+.ralph/
+.antigravitycli/
+PROMPT.md
+AGENTS.md
+plantvillage_new/
+
+# Classifier model, kept locally: train it with the CropCheckUp-training repository
+public/models/plant_disease_model.onnx
+
+CLAUDE.md

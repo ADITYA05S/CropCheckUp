@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="CropCheckUp logo">
+  <defs>
+    <linearGradient id="ccu-bg" x1="0" y1="64" x2="64" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#056b39"/>
+      <stop offset="1" stop-color="#0b9e55"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="url(#ccu-bg)"/>
+  <path d="M18 46l-7 7" stroke="#fff" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M15 49C14 27 28 13 52 12c1 24-14 38-37 37Z" fill="#fff"/>
+  <path d="M23.5 33.5l7 7 12.5-15.5" fill="none" stroke="#078848" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
